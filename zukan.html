@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ミックス犬図鑑 | MixDog Lab</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <a href="index.html" class="nav-logo">MixDog Lab</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="zukan.html" class="active">図鑑</a></li>
+    <li><a href="border.html">ボーダーコリーの話</a></li>
+    <li><a href="genetics.html">遺伝のしくみ</a></li>
+    <li><a href="profile.html">プロフィール</a></li>
+  </ul>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+  <img class="hero-img"
+    src="hero-group.png"
+    alt="ミックス犬図鑑">
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <h1>ミックス犬図鑑</h1>
+    <p>親犬の組み合わせから、成犬の姿・性格・遺伝的傾向を調べよう</p>
+  </div>
+</section>
+
+<!-- 図鑑一覧 -->
+<section class="section section-dark" id="zukan-list">
+  <p class="section-sub">全9種のミックス犬を紹介。写真・親犬・特徴・遺伝的傾向を掲載しています。</p>
+
+  <div class="card-grid">
+
+    <!-- 1. チワックス -->
+    <div class="card">
+      <img class="card-img"
+        src="chiwaxx.png"
+        alt="チワックス">
+      <div class="card-body">
+        <span class="tag">小型</span><span class="tag">短毛〜中毛</span>
+        <p class="card-parents">チワワ × ダックスフンド</p>
+        <h3 class="card-name">チワックス</h3>
+        <p class="card-desc">
+          成犬体重：2〜5kg｜成犬体高：20〜35cm<br>
+          チワワの小柄さとダックスの胴長体型が合わさる傾向。毛色は両親に依存し多様。甘えん坊で好奇心旺盛な性格が多い。
+        </p>
+        <p class="card-desc" style="color:var(--green-mid); font-size:12px;">
+          遺伝傾向：胴長・短足は優性的に出やすい。毛色は黒・タン・クリームなど多様。
+        </p>
+      </div>
+    </div>
+
+    <!-- 2. ポメプー -->
+    <div class="card">
+      <img class="card-img"
+        src="pomepoo.png"
+        alt="ポメプー">
+      <div class="card-body">
+        <span class="tag">小型</span><span class="tag">巻き毛〜ふわふわ</span>
+        <p class="card-parents">ポメラニアン × トイプードル</p>
+        <h3 class="card-name">ポメプー</h3>
+        <p class="card-desc">
+          成犬体重：2〜4kg｜成犬体高：20〜28cm<br>
+          ふわふわの毛並みが特徴。プードル由来の巻き毛が出やすく、抜け毛が少ない傾向。活発で人懐っこい性格。
+        </p>
+        <p class="card-desc" style="color:var(--green-mid); font-size:12px;">
+          遺伝傾向：プードルの巻き毛遺伝子が強く出やすい。アプリコット・クリーム・白が多い。
+        </p>
+      </div>
+    </div>
+
+    <!-- 3. ゴールデンドゥードル -->
+    <div class="card">
+      <img class="card-img"
+        src="goldendoodle.png"
+        alt="ゴールデンドゥードル">
+      <div class="card-body">
+        <span class="tag">大型</span><span class="tag">巻き毛〜波毛</span>
+        <p class="card-parents">ゴールデンレトリバー × トイプードル</p>
+        <h3 class="card-name">ゴールデンドゥードル</h3>
+        <p class="card-desc">
+          成犬体重：15〜30kg｜成犬体高：50〜65cm<br>
+          大型で温厚、知性が高い。プードル由来の低アレルゲン毛質が出やすく人気。家族犬として最適。
+        </p>
+        <p class="card-desc" style="color:var(--green-mid); font-size:12px;">
+          遺伝傾向：毛質はプードルの巻き毛が優位に出やすい。ゴールデン・クリーム系が多い。
+        </p>
+      </div>
+    </div>
+
+    <!-- 4. ラブラドゥードル -->
+    <div class="card">
+      <img class="card-img"
+        src="labradoodle.png"
+        alt="ラブラドゥードル">
+      <div class="card-body">
+        <span class="tag">大型</span><span class="tag">巻き毛〜直毛</span>
+        <p class="card-parents">ラブラドールレトリバー × プードル</p>
+        <h3 class="card-name">ラブラドゥードル</h3>
+        <p class="card-desc">
+          成犬体重：20〜35kg｜成犬体高：55〜65cm<br>
+          介助犬としても活躍する知性派。温和で訓練しやすい。毛質はストレートから巻き毛まで幅がある。
+        </p>
+        <p class="card-desc" style="color:var(--green-mid); font-size:12px;">
+          遺伝傾向：毛色はクリーム・チョコレート・ブラックが多い。体格はラブに寄りやすい。
+        </p>
+      </div>
+    </div>
+
+    <!-- 5. パグル -->
+    <div class="card">
+      <img class="card-img"
+        src="puggle.png"
+        alt="パグル">
+      <div class="card-body">
+        <span class="tag">小〜中型</span><span class="tag">短毛</span>
+        <p class="card-parents">パグ × ビーグル</p>
+        <h3 class="card-name">パグル</h3>
+        <p class="card-desc">
+          成犬体重：7〜14kg｜成犬体高：30〜38cm<br>
+          パグの愛嬌とビーグルの活発さを兼ね備える。鼻ぺちゃがやや緩和され、呼吸しやすい傾向。
+        </p>
+        <p class="card-desc" style="color:var(--green-mid); font-size:12px;">
+          遺伝傾向：短頭種の特徴が和らぐことが多い。タン・フォーン系の毛色が多い。
+        </p>
+      </div>
+    </div>
+
+    <!-- 6. マルプー -->
+    <div class="card">
+      <img class="card-img"
+        src="maltipoo.png"
+        alt="マルプー">
+      <div class="card-body">
+        <span class="tag">超小型</span><span class="tag">巻き毛〜波毛</span>
+        <p class="card-parents">マルチーズ × トイプードル</p>
+        <h3 class="card-name">マルプー</h3>
+        <p class="card-desc">
+          成犬体重：2〜4kg｜成犬体高：20〜28cm<br>
+          白またはクリームのふわふわ毛が多い。非常に人懐っこく、室内犬として人気が高い。
+        </p>
+        <p class="card-desc" style="color:var(--green-mid); font-size:12px;">
+          遺伝傾向：白・アプリコット・クリームが多い。プードルの巻き毛遺伝子が出やすい。
+        </p>
+      </div>
+    </div>
+
+    <!-- 7. モーキー -->
+    <div class="card">
+      <img class="card-img"
+        src="morkie.png"
+        alt="モーキー">
+      <div class="card-body">
+        <span class="tag">超小型</span><span class="tag">長毛</span>
+        <p class="card-parents">マルチーズ × ヨークシャーテリア</p>
+        <h3 class="card-name">モーキー</h3>
+        <p class="card-desc">
+          成犬体重：2〜4kg｜成犬体高：18〜25cm<br>
+          シルキーな長毛が特徴。ヨーキーのタン＆ブルーとマルチーズの白が混ざり、美しい毛色に。
+        </p>
+        <p class="card-desc" style="color:var(--green-mid); font-size:12px;">
+          遺伝傾向：毛色はシルバー・ブルー・タン・白の組み合わせ。長毛は安定して出やすい。
+        </p>
+      </div>
+    </div>
+
+    <!-- 8. シュナードル -->
+    <div class="card">
+      <img class="card-img"
+        src="schnoodle.png"
+        alt="シュナードル">
+      <div class="card-body">
+        <span class="tag">小〜中型</span><span class="tag">ウェービー</span>
+        <p class="card-parents">ミニチュアシュナウザー × プードル</p>
+        <h3 class="card-name">シュナードル</h3>
+        <p class="card-desc">
+          成犬体重：5〜10kg｜成犬体高：30〜38cm<br>
+          賢く訓練しやすい。シュナウザーの特徴的な眉毛がやや残ることが多い。抜け毛少なめ。
+        </p>
+        <p class="card-desc" style="color:var(--green-mid); font-size:12px;">
+          遺伝傾向：ソルト＆ペッパー・シルバー・ブラックが多い。ひげは薄く残りやすい。
+        </p>
+      </div>
+    </div>
+
+    <!-- 9. コーギースキー -->
+    <div class="card">
+      <img class="card-img"
+        src="corgski.png"
+        alt="コーギースキー">
+      <div class="card-body">
+        <span class="tag">中型</span><span class="tag">ダブルコート</span>
+        <p class="card-parents">コーギー × シベリアンハスキー</p>
+        <h3 class="card-name">コーギースキー</h3>
+        <p class="card-desc">
+          成犬体重：10〜20kg｜成犬体高：35〜48cm<br>
+          コーギーの短足とハスキーの目の色・模様が合わさった個性的な外見。エネルギッシュで運動好き。
+        </p>
+        <p class="card-desc" style="color:var(--green-mid); font-size:12px;">
+          遺伝傾向：ハスキーのブルーアイが出ることも。白・グレー・タンの組み合わせが多い。
+        </p>
+      </div>
+    </div>
+
+  </div><!-- /card-grid -->
+
+  <!-- 出典・注記 -->
+  <div style="margin-top: 48px; padding: 24px; background: rgba(255,255,255,0.08); border-radius: var(--radius); font-size: 13px; color: rgba(255,255,255,0.7);">
+    <p style="font-weight:700; color: var(--yellow); margin-bottom:8px;">【写真・情報の出典について】</p>
+    <p>各犬種の写真は、生成AI（Adobe Firefly）で制作者が作成したイメージ画像です。実在の個体ではなく、犬種の一般的な特徴を表すために制作しました。</p>
+    <p style="margin-top:8px;">犬種の特徴・遺伝傾向は、以下を参照し制作者が考察・編集したものです。</p>
+    <ul style="margin-top:8px; padding-left: 20px; line-height:2;">
+      <li>ジャパンケネルクラブ（JKC）公式サイト：<a href="https://www.jkc.or.jp/" style="color:var(--green-light);">https://www.jkc.or.jp/</a></li>
+      <li>各ブリーダー・犬種紹介サイト（参照日：2026年）</li>
+    </ul>
+  </div>
+
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <p><strong>MixDog Lab</strong> ― ミックス犬の組み合わせと遺伝の世界</p>
+  <p style="margin-top:6px;">武蔵野美術大学 通信教育課程 デザイン情報学科　© 2026 小渡遥月</p>
+</footer>
+
+</body>
+</html>

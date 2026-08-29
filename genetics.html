@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>遺伝のしくみ | MixDog Lab</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <a href="index.html" class="nav-logo">MixDog Lab</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="zukan.html">図鑑</a></li>
+    <li><a href="border.html">ボーダーコリーの話</a></li>
+    <li><a href="genetics.html" class="active">遺伝のしくみ</a></li>
+    <li><a href="profile.html">プロフィール</a></li>
+  </ul>
+</nav>
+
+<!-- Hero -->
+<section class="hero" style="height: 360px;">
+  <img class="hero-img"
+    src="hero-group.png"
+    alt="遺伝のしくみ">
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <h1>毛色や毛質は、<br>どう決まるの？</h1>
+    <p>遺伝のしくみを、うちの犬を例に考えてみた</p>
+  </div>
+</section>
+
+<!-- Introduction -->
+<section class="section section-cream">
+  <h2 class="section-title" style="color: var(--green-dark);">そもそも「遺伝」ってなに？</h2>
+  <p class="section-sub" style="color: var(--text-mid);">制作者が調べ・考察した内容をまとめています</p>
+  <div style="max-width: 720px;">
+    <p style="font-size: 15px; line-height: 1.9;">
+      犬の毛色・体型・耳の形などの見た目は、親から受け継いだ「遺伝子」によって決まります。
+      ミックス犬はそれぞれ異なる犬種の親を持つため、どちらの特徴が出るかは子犬によって異なります。
+    </p>
+    <p style="font-size: 15px; line-height: 1.9; margin-top: 16px;">
+      遺伝には大きく分けて「優性遺伝（顕性遺伝）」と「劣性遺伝（潜性遺伝）」という考え方があります。
+      ここでは制作者が調べ・考察した内容として、わかりやすく解説します。
+    </p>
+    <div style="background: var(--green-light); border-radius: var(--radius); padding: 16px 20px; margin-top: 20px; font-size: 13px; color: var(--green-dark);">
+      ⚠️ 本ページの内容は制作者の考察・学習メモとしてまとめたものです。専門的な遺伝学の内容と異なる場合があります。参考文献は下部に記載しています。
+    </div>
+  </div>
+</section>
+
+<!-- 優性 vs 劣性 -->
+<section class="section section-dark">
+  <h2 class="section-title">優性遺伝と劣性遺伝</h2>
+  <p class="section-sub">基本的な考え方</p>
+  <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px; max-width: 800px;">
+    <div style="background: rgba(255,255,255,0.1); border-radius: var(--radius); padding: 24px;">
+      <h3 style="color: var(--yellow); font-size: 18px; margin-bottom: 12px;">優性遺伝（顕性遺伝）</h3>
+      <p style="font-size: 14px; line-height: 1.8;">
+        親のどちらか一方でも持っていれば、子に現れやすい形質。<br><br>
+        例：黒い毛色は茶色より優性的に出やすい。垂れ耳は立ち耳より出やすいことが多い。
+      </p>
+    </div>
+    <div style="background: rgba(255,255,255,0.1); border-radius: var(--radius); padding: 24px;">
+      <h3 style="color: var(--yellow); font-size: 18px; margin-bottom: 12px;">劣性遺伝（潜性遺伝）</h3>
+      <p style="font-size: 14px; line-height: 1.8;">
+        両親の両方から受け継いだときだけ現れる形質。<br><br>
+        例：マリーのスムースコート（短毛）は、両親ともに短毛遺伝子を持つときに現れる。
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- 具体例：毛色 -->
+<section class="section section-green">
+  <h2 class="section-title">①毛色の遺伝</h2>
+  <p class="section-sub">ゴールデンドゥードルを例に考えてみる</p>
+  <div style="max-width: 720px;">
+    <p style="font-size: 15px; line-height: 1.9;">
+      ゴールデンレトリバー（ゴールデン色）×トイプードル（アプリコット・クリーム・黒など多様）を掛け合わせると、
+      子犬の毛色は親のどちらに寄るかで大きく変わります。
+    </p>
+    <table class="genetics-table" style="margin-top: 20px;">
+      <thead>
+        <tr>
+          <th>毛色の組み合わせ</th>
+          <th>子犬に出やすい毛色</th>
+          <th>理由（制作者の考察）</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>ゴールデン × クリームプードル</td>
+          <td>クリーム・アプリコット系</td>
+          <td>薄い毛色同士なので似た色が出やすい</td>
+        </tr>
+        <tr>
+          <td>ゴールデン × 黒プードル</td>
+          <td>黒・濃いゴールド系が多い</td>
+          <td>黒は優性的に出やすいため</td>
+        </tr>
+        <tr>
+          <td>ゴールデン × シルバープードル</td>
+          <td>クリーム・シルバー・ゴールド系</td>
+          <td>シルバーは退色遺伝子が関係</td>
+        </tr>
+      </tbody>
+    </table>
+    <p style="margin-top: 12px; font-size: 12px; opacity: 0.8;">※上記は制作者の考察に基づく内容です。実際の毛色は個体差があります。</p>
+  </div>
+</section>
+
+<!-- 具体例：毛質 -->
+<section class="section section-light">
+  <h2 class="section-title" style="color: var(--green-dark);">②毛質の遺伝（マリーの例）</h2>
+  <p class="section-sub" style="color: var(--text-mid);">スムースコートはなぜ生まれるのか</p>
+  <div style="max-width: 720px;">
+    <p style="font-size: 15px; line-height: 1.9; color: var(--text-dark);">
+      うちのボーダーコリー「マリー」はスムースコート（短毛）です。
+      ラフコート（長毛）がボーダーコリーの一般的なイメージですが、スムースコートも同じ犬種内に存在します。
+    </p>
+    <p style="font-size: 15px; line-height: 1.9; color: var(--text-dark); margin-top: 16px;">
+      これは「毛質を決める遺伝子（FGF5遺伝子など）」の組み合わせによります。
+      短毛は劣性形質とされており、両親ともに短毛遺伝子を持っていると子に現れます。
+    </p>
+    <div style="background: var(--green-main); color: var(--white); border-radius: var(--radius); padding: 20px 24px; margin-top: 24px;">
+      <p style="font-weight: 700; color: var(--yellow); margin-bottom: 8px;">マリーから学んだこと</p>
+      <p style="font-size: 14px; line-height: 1.8;">
+        ペットショップで「ボーダーコリー」として売られていても、毛質は個体によって大きく異なります。
+        ラフコートとスムースコートでは見た目が全然違うため、成犬の姿を事前に知ることがとても重要です。
+        これはミックス犬でも同様で、「どんな大人になるか」を知るための情報が必要だと感じました。
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- 具体例：耳の形 -->
+<section class="section section-dark">
+  <h2 class="section-title">③耳の形・体型の遺伝</h2>
+  <p class="section-sub">ミックス犬でよく見られる傾向</p>
+  <table class="genetics-table" style="max-width: 720px;">
+    <thead>
+      <tr>
+        <th>形質</th>
+        <th>優性に出やすい</th>
+        <th>劣性に出やすい</th>
+        <th>ミックス犬での傾向</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>耳の形</strong></td>
+        <td>垂れ耳</td>
+        <td>立ち耳</td>
+        <td>垂れ耳×立ち耳の場合、垂れ耳やセミアップ耳が出やすい</td>
+      </tr>
+      <tr>
+        <td><strong>体の大きさ</strong></td>
+        <td>中〜大型寄り</td>
+        <td>小型</td>
+        <td>両親の中間サイズになることが多い</td>
+      </tr>
+      <tr>
+        <td><strong>マズルの長さ</strong></td>
+        <td>長めのマズル</td>
+        <td>短頭（鼻ぺちゃ）</td>
+        <td>短頭×長頭の場合、やや短めになるが緩和されることも</td>
+      </tr>
+      <tr>
+        <td><strong>胴の長さ</strong></td>
+        <td>胴長（ダックスなど）</td>
+        <td>標準</td>
+        <td>ダックス系ミックスは胴長傾向が出やすい</td>
+      </tr>
+    </tbody>
+  </table>
+  <p style="margin-top: 16px; font-size: 12px; opacity: 0.75;">※制作者の考察に基づく内容です。実際の発現は個体差があります。</p>
+</section>
+
+<!-- References -->
+<section class="section section-cream">
+  <h2 class="section-title" style="color: var(--green-dark);">参考文献・参考サイト</h2>
+  <ul class="ref-list">
+    <li>ジャパンケネルクラブ（JKC）公式サイト「犬種標準」<br>
+      <a href="https://www.jkc.or.jp/">https://www.jkc.or.jp/</a>（参照日：2026年）</li>
+    <li>文化庁「著作権を学ぶ」<br>
+      <a href="https://www.bunka.go.jp/seisaku/chosakuken/">https://www.bunka.go.jp/seisaku/chosakuken/</a>（参照日：2026年）</li>
+    <li>各犬種ブリーダーサイト・犬種紹介サイト（参照日：2026年）</li>
+    <li>画像：制作者撮影の写真（マリー）、およびAdobe Firefly（<a href="https://firefly.adobe.com/">https://firefly.adobe.com/</a>）による生成画像（図鑑の各犬種）</li>
+  </ul>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <p><strong>MixDog Lab</strong> ― ミックス犬の組み合わせと遺伝の世界</p>
+  <p style="margin-top:6px;">武蔵野美術大学 通信教育課程 デザイン情報学科　© 2026 小渡遥月</p>
+</footer>
+
+</body>
+</html>
